@@ -1,0 +1,21 @@
+# Local machine configuration and secrets
+local.properties
+**/local.properties
+*.jks
+*.keystore
+.env
+.env.*
+
+# Build output
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE files
+.idea/
+*.iml
+
+# Binary assets fetched by scripts/fetch-binary-assets.sh when publishing
+# through a UTF-8-only snapshot. They are pinned upstream files; see README.
